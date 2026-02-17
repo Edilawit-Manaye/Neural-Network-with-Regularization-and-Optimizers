@@ -20,7 +20,7 @@ This will:
 1. Load the Digits classification dataset (sklearn).
 2. Train the same network architecture with each optimizer (GD, RMSProp, Adam, Newton).
 3. Save learning curve plots (loss and test accuracy) to the project folder.
-4. Run the bonus Muon vs Adam comparison and save convergence plots.
+4. Run the Muon vs Adam comparison and save convergence plots.
 
 ## Demonstrate Forward/Backward Propagation
 ```bash
