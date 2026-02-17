@@ -22,20 +22,8 @@ This will:
 3. Save learning curve plots (loss and test accuracy) to the project folder.
 4. Run the Muon vs Adam comparison and save convergence plots.
 
-## Demonstrate Forward/Backward Propagation
-```bash
-python demo_forward_backward.py
+
 ```
-
-This explicitly shows forward and backward propagation working layer by layer, demonstrating that the implementation is correct.
-
-## Output Files
-- `learning_curves_loss.png` – Training loss vs epoch for all four main optimizers.
-- `learning_curves_accuracy.png` – Test accuracy vs epoch for all four.
-- `muon_vs_adam_loss.png` – Bonus: Muon vs Adam (loss).
-- `muon_vs_adam_accuracy.png` – Bonus: Muon vs Adam (accuracy).
-
-
 ## Project Structure
 - `forwardprop.py` – Explicit forward propagation.
 - `backprop.py` – Explicit backward propagation (gradient computation).
