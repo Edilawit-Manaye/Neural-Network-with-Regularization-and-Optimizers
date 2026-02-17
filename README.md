@@ -25,10 +25,10 @@ This will:
 
 
 ## Project Structure
-- `forwardprop.py` – Explicit forward propagation.
-- `backprop.py` – Explicit backward propagation (gradient computation).
-- `train.py` – Main training script with all optimizers.
-- `optimizers.py` – GradientDescent, RMSProp, Adam, NewtonMethod, Muon (with Newton–Schulz).
-- `demo_forward_backward.py` – Demonstration script showing forward/backward work correctly.
-- `neural_network.py` – Class-based NN implementation.
-- `main.py` – Alternative training script (class-based approach).
+- `forwardprop.py` - Forward propagation
+- `backprop.py` - Backward propagation (gradient computation)
+- `train.py` - Main training script with all optimizers
+- `optimizers.py` - GradientDescent, RMSProp, Adam, NewtonMethod, Muon (Newton-Schulz)
+- `demo_forward_backward.py` - Demo: forward/backward propagation
+- `neural_network.py` - Class-based neural network implementation
+- `main.py` - Alternative training script (class-based)
