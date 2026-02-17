@@ -23,7 +23,7 @@ This will:
 4. Run the Muon vs Adam comparison and save convergence plots.
 
 
-```
+
 ## Project Structure
 - `forwardprop.py` – Explicit forward propagation.
 - `backprop.py` – Explicit backward propagation (gradient computation).
