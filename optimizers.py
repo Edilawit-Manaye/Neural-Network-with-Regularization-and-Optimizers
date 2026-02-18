@@ -20,6 +20,28 @@ class GradientDescent:
             biases[i] -= self.lr * grads_b[i]
 
 
+class GradientDescentMomentum:
+
+    def __init__(self, lr=0.01, momentum=0.9):
+        self.lr = lr
+        self.momentum = momentum
+        self.velocity_W = None
+        self.velocity_b = None
+
+    def init_state(self, weights, biases):
+        self.velocity_W = [np.zeros_like(w) for w in weights]
+        self.velocity_b = [np.zeros_like(b) for b in biases]
+
+    def step(self, weights, biases, grads_W, grads_b):
+        if self.velocity_W is None:
+            self.init_state(weights, biases)
+        for i in range(len(weights)):
+            self.velocity_W[i] = self.momentum * self.velocity_W[i] + grads_W[i]
+            self.velocity_b[i] = self.momentum * self.velocity_b[i] + grads_b[i]
+            weights[i] -= self.lr * self.velocity_W[i]
+            biases[i] -= self.lr * self.velocity_b[i]
+
+
 class RMSProp:
 
     def __init__(self, lr=0.001, decay=0.9, eps=1e-8):

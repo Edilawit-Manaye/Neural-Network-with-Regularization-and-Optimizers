@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
 from neural_network import NeuralNetwork
-from optimizers import GradientDescent, RMSProp, Adam, NewtonMethod, Muon
+from optimizers import GradientDescent, GradientDescentMomentum, RMSProp, Adam, NewtonMethod, Muon
 
 
 def load_data():
@@ -77,6 +77,7 @@ def run_main_comparison():
 
     optimizers = {
         'Gradient Descent': GradientDescent(lr=0.1),
+        'GD with Momentum': GradientDescentMomentum(lr=0.1, momentum=0.9),
         'RMSProp': RMSProp(lr=0.001, decay=0.9),
         'Adam': Adam(lr=0.001, beta1=0.9, beta2=0.999),
         "Newton's method": NewtonMethod(lr=0.3, damping=1e-2),
