@@ -128,7 +128,7 @@ def main():
 
     optimizers = {
         'Gradient Descent': GradientDescent(lr=learning_rate),
-        'GD with Momentum': GradientDescentMomentum(lr=learning_rate, momentum=0.9),
+        'GD with Momentum': GradientDescentMomentum(lr=0.02, momentum=0.9),
         'RMSProp': RMSProp(lr=0.001, decay=0.9),
         'Adam': Adam(lr=0.001, beta1=0.9, beta2=0.999),
         "Newton's method": NewtonMethod(lr=0.1, damping=0.1),

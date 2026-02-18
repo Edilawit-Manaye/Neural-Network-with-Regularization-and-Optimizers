@@ -77,7 +77,7 @@ def run_main_comparison():
 
     optimizers = {
         'Gradient Descent': GradientDescent(lr=0.1),
-        'GD with Momentum': GradientDescentMomentum(lr=0.1, momentum=0.9),
+        'GD with Momentum': GradientDescentMomentum(lr=0.02, momentum=0.9),
         'RMSProp': RMSProp(lr=0.001, decay=0.9),
         'Adam': Adam(lr=0.001, beta1=0.9, beta2=0.999),
         "Newton's method": NewtonMethod(lr=0.3, damping=1e-2),
